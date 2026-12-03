@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sudharsan S M | Software Developer &amp; CSE Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Sudharsan S M, Bachelor of Engineering in Computer Science and Engineering student at KPR Institute of Engineering and Technology, Coimbatore. Explore projects, internships, technical skills, and certifications."
+    />
+    <meta
+      name="keywords"
+      content="Sudharsan S M, Computer Science and Engineering, Software Developer, Java, Python, React, Spring Boot, KPR Institute of Engineering and Technology, Portfolio"
+    />
+    <meta name="author" content="Sudharsan S M" />
+    <meta name="theme-color" content="#070B14" />
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sudharsan S M | Software Developer &amp; CSE Portfolio" />
+    <meta
+      property="og:description"
+      content="Computer Science and Engineering student at KPR Institute of Engineering and Technology, Coimbatore. Skilled in Java, Python, JavaScript, React, Spring Boot, MySQL, and MongoDB."
+    />
+    <meta property="og:image" content="/profile.jpg" />
+
+    <!-- Twitter Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sudharsan S M | Software Developer &amp; CSE Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Personal developer portfolio of Sudharsan S M — projects, internships, skills, and verified certifications."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Google Fonts: Plus Jakarta Sans, Inter, JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme');
+          var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+          var root = document.documentElement;
+          root.classList.remove('light', 'dark');
+          root.classList.add(theme);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-500/20 selection:text-blue-600 dark:bg-navy-950 dark:text-slate-100 dark:selection:text-blue-400">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
